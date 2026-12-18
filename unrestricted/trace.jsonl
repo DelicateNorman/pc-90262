@@ -1,0 +1,8 @@
+{"minute_utc":"2026-12-18T02:31Z","check":"Check catalog status before further research","excerpt":"[draft] PC-90262 awaiting listing"}
+{"minute_utc":"2026-12-18T02:36Z","check":"Recheck question #2614","excerpt":"A negative answer could exhibit a sequence of exact fixed points with $N\\to\\infty$ and scaled gap bounded strictly below the target by a fixed margin."}
+{"minute_utc":"2026-12-18T02:40Z","check":"Numerical trial at s=0.1 (diagnostic only)","excerpt":"42.569912510951184"}
+{"minute_utc":"2026-12-18T02:42Z","check":"First starting box failed the preconditioned residual test","excerpt":"assert norm(defect)<radius/4"}
+{"minute_utc":"2026-12-18T02:42Z","check":"Nonzero commutator with incorrectly scaled final block","excerpt":"18 (0, 4) -0.4558614397244004 -0.4558614397244004"}
+{"minute_utc":"2026-12-18T02:42Z","check":"Corrected trial check","excerpt":"trial bound: 42.56 < Delta / (L/N) < 42.58"}
+{"minute_utc":"2026-12-18T02:44Z","check":"Contraction check","excerpt":"16 fields: 325 polarization checks; 325 detect dropped terms"}
+{"minute_utc":"2026-12-18T02:46Z","check":"Rational rejection controls","excerpt":"50 perturbed coefficient boxes excluded"}

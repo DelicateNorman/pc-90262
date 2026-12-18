@@ -1,0 +1,17 @@
+Author certificate and checks (not an official verdict).
+Python 3.12.3, assertions enabled, one thread.
+center.py
+proposal agrees with center.json
+uniform.py
+25 equations: derivative error <=1/2, displacement < radius/4
+9 omitted equations restored
+trial bound: 42.56 < Delta / (L/N) < 42.58
+controls.py
+50 perturbed coefficient boxes excluded
+incorrect off-diagonal normalization rejected
+six malformed center tables rejected
+contractions.py
+11 fields: 325 polarization checks; 325 detect dropped terms
+11 fields: 16 direct thermal checks
+16 fields: 325 polarization checks; 325 detect dropped terms
+16 fields: 16 direct thermal checks
