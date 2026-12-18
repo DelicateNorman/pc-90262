@@ -1,0 +1,12 @@
+{"minute_utc":"2026-12-18T02:04Z","check":"Read ordergap/one.md","excerpt":"Sequences with one surviving eigenvalue"}
+{"minute_utc":"2026-12-18T02:07Z","check":"Exploratory calculation with two retained modes (three blocks)","excerpt":"[0.03846154 0.48076923 0.48076923]"}
+{"minute_utc":"2026-12-18T02:08Z","check":"Exploratory moment optimization for two modes","excerpt":"51.191535434210735"}
+{"minute_utc":"2026-12-18T02:09Z","check":"Initial sign check: rank 2, lower endpoint, four subdivisions","excerpt":"2 low 4 []"}
+{"minute_utc":"2026-12-18T02:13Z","check":"Factor pair slack for positive sign","excerpt":"(6*t - 1)*(192*t**3 - 112*t**2 + 12*t - 1)"}
+{"minute_utc":"2026-12-18T02:18Z","check":"Direct sign certificate","excerpt":"525 5122ad9035d90cbe38c6623747dd175ed3d1747fcf65c1c8025acb487465f196"}
+{"minute_utc":"2026-12-18T02:19Z","check":"Rational interpolation","excerpt":"525 5122ad9035d90cbe38c6623747dd175ed3d1747fcf65c1c8025acb487465f196"}
+{"minute_utc":"2026-12-18T02:20Z","check":"Algebra check","excerpt":"full quadratic eliminant passed"}
+{"minute_utc":"2026-12-18T02:21Z","check":"Exact finite ordered case","excerpt":"ordered 3 50 scaled gap 106/3"}
+{"minute_utc":"2026-12-18T02:23Z","check":"Expansion at fixed ratio","excerpt":"-608*sqrt(6)/3 - 496 -992.4299212040575"}
+{"minute_utc":"2026-12-18T02:26Z","check":"Independent derivatives","excerpt":"rational change of variables and implicit derivatives passed"}
+{"minute_utc":"2026-12-18T02:26Z","check":"Rounded ranks with exact interval control","excerpt":"10000000000 745969488 correction in -99242992 -99242991 units of 1e-5"}

@@ -1,0 +1,44 @@
+Author checks, not a platform checker result.
+Python 3.12.3, SymPy 1.14.0, assertions on.
+
+certify.py
+2 high 1 pieces 25 positive coefficients
+2 low 4 pieces 140 positive coefficients
+3 high 1 pieces 25 positive coefficients
+3 low 1 pieces 35 positive coefficients
+4 high 1 pieces 25 positive coefficients
+4 low 1 pieces 35 positive coefficients
+5 high 1 pieces 25 positive coefficients
+5 low 1 pieces 35 positive coefficients
+6 high 1 pieces 25 positive coefficients
+6 low 1 pieces 35 positive coefficients
+7 high 1 pieces 25 positive coefficients
+7 low 1 pieces 35 positive coefficients
+8 high 1 pieces 25 positive coefficients
+8 low 1 pieces 35 positive coefficients
+525 5122ad9035d90cbe38c6623747dd175ed3d1747fcf65c1c8025acb487465f196
+
+interpolate.py
+525 5122ad9035d90cbe38c6623747dd175ed3d1747fcf65c1c8025acb487465f196
+
+algebra.py
+pair factorizations passed
+full quadratic eliminant passed
+one-mode squares, block identities, upper sequence limit passed
+
+derivative.py
+rational change of variables and implicit derivatives passed
+first correction: -608*sqrt(6)/3 - 496
+
+finite.py
+hypercubic sector including the saturated positive pair passed
+ordered 3 50 scaled gap 106/3
+ordered 10 49 scaled gap 14573/375
+ordered 7 53 scaled gap 258/7
+nine altered systems rejected
+
+brackets.py
+10000 745 correction in -99095056 -99095055 units of 1e-5
+1000000 74596 correction in -99241519 -99241518 units of 1e-5
+100000000 7459694 correction in -99242978 -99242977 units of 1e-5
+10000000000 745969488 correction in -99242992 -99242991 units of 1e-5
